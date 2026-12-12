@@ -24,7 +24,7 @@ public class methods_and_objects{
         System.out.println("Enter which fucntion you want to use: ");
         Scanner sc = new Scanner(System.in);
         String func = sc.nextLine().trim().toLowerCase();
-        Calculator calc = new Calculator();
+        calculator calc = new calculator();
         float n1, n2;
         System.out.println("Enter the two numbers: ");
         n1 = sc.nextFloat();
@@ -68,7 +68,7 @@ public class methods_and_objects{
     }
 }
 
-class Calculator{
+class calculator{
     float add(float n1, float n2){
         return n1+n2;
     }
