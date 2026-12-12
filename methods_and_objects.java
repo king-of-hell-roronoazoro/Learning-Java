@@ -29,23 +29,36 @@ public class methods_and_objects{
         System.out.println("Enter the two numbers: ");
         n1 = sc.nextFloat();
         n2 = sc.nextFloat();
+        float result;
         switch (func){
             case "add":
-                float result = calc.add(n1, n2);
+                result = calc.add(n1, n2);
                 System.out.print("The result is: ");
                 System.out.println(result);
                 break;
             case "sub":
-
+                result = calc.sub(n1, n2);
+                System.out.print("The result is: ");
+                System.out.println(result);
                 break;
             case "mul":
-
+                result = calc.mul(n1, n2);
+                System.out.print("The result is: ");
+                System.out.println(result);
                 break;
             case "div":
-
+                if(n2 == 0){
+                    System.out.println("The result is: INF");
+                    break;
+                }
+                result = calc.div(n1, n2);
+                System.out.print("The result is: ");
+                System.out.println(result);
                 break;
             case "rem":
-
+                result = calc.rem(n1, n2);
+                System.out.print("The result is: ");
+                System.out.println(result);
                 break;
             default:
                 System.out.println("Error in running the program. Please try again");
