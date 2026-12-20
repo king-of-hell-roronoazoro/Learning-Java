@@ -2,7 +2,7 @@ package Library.Model;
 
 public class Book{ //it won't work unless it's public
     private String author;
-    String title;
+    protected String title;
     public Book(String author, String title){ //same here
         this.author = author;
         this.title = title;
