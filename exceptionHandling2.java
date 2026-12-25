@@ -7,13 +7,15 @@ public class exceptionHandling2{
         int n1 = 0;
         try{
             if(num == 0)
-                throw new ArithmeticException("No zeros pls");
+                throw new ArithmeticException("No zeros pls"); //creates exception
             n1 = 100/num;
+        }
+        catch(ArithmeticException e){ //accepts it
+            System.out.println(e); //prints it
         }
         catch(Exception e){
             System.out.println(e);
         }
         System.out.println(n1);
-        sc.close();
     }
 }
